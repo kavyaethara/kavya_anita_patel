@@ -1,0 +1,16 @@
+id,createdTime,Name,Status,Project,EstimateHours,Done
+recTaskAP00000101,2026-11-12T10:00:00.000Z,Refill list shows stale count after refresh,Todo,Patient portal refill flow,3,false
+recTaskAP00000102,2026-11-12T11:00:00.000Z,Pharmacy phone link not tappable on mobile,In progress,Patient portal refill flow,2,false
+recTaskAP00000103,2026-11-13T09:00:00.000Z,Loading spinner persists on slow network,Todo,Patient portal refill flow,2,false
+recTaskAP00000104,2026-11-11T14:00:00.000Z,Refill date format inconsistent across cards,In progress,Patient portal refill flow,3,false
+recTaskAP00000091,2026-09-15T10:00:00.000Z,Old refill banner overlaps header,Done,Patient portal refill flow,2,true
+recTaskAP00000092,2026-08-28T10:00:00.000Z,Legacy empty state missing icon,Done,Patient portal refill flow,1,true
+recTaskAP00000093,2026-09-02T10:00:00.000Z,Deprecated refill modal focus trap,Done,Patient portal refill flow,3,true
+recTaskAP00000116,2026-01-20T09:30:00.000Z,Marketing site hero redesign,In progress,Meridian website refresh,16,false
+recTaskAP00000117,2026-02-10T15:00:00.000Z,Offline cache layer for clinics,In progress,Patient portal mobile app,20,false
+recTaskAP00000110,2026-11-10T10:00:00.000Z,Appointments flow contrast review,Todo,Patient portal appointments,2,false
+recTaskAP00000111,2026-11-09T10:00:00.000Z,Messaging attachment size error,In progress,Patient portal messaging,2,false
+recTaskAP00000112,2026-11-07T10:00:00.000Z,Onboarding consent copy review,Todo,Patient portal onboarding,1,false
+recTaskAP00000113,2026-11-05T10:00:00.000Z,Search empty state polish,Todo,Patient portal search,2,false
+recTaskAP00000114,2026-11-04T10:00:00.000Z,Fintech dashboard tile spacing,Todo,Fintech client,2,false
+recTaskAP00000115,2026-11-03T10:00:00.000Z,Notification preferences bug,Todo,Patient portal settings,2,false

@@ -1,0 +1,10 @@
+id,key,project_key,issue_type,summary,description,status,priority,assignee,reporter,sprint_id,story_points,created,updated
+40012,PORTAL-412,PORTAL,Story,Refill flow empty state,Build the refill flow empty state screen.,In Review,High,user-dev,user-jordan,77,5,2026-11-05T10:00:00Z,2026-11-13T10:00:00Z
+40018,PORTAL-418,PORTAL,Story,Refill confirm screen,Build the refill confirmation screen and primary button.,In Review,High,user-dev,user-jordan,77,5,2026-11-06T10:00:00Z,2026-11-13T10:00:00Z
+40026,PORTAL-426,PORTAL,Task,Refill flow accessibility pass,Run an accessibility pass on the refill flow.,In Progress,Medium,user-dev,user-jordan,77,3,2026-11-08T10:00:00Z,2026-11-12T10:00:00Z
+40001,PORTAL-401,PORTAL,Story,Refill list view,Refill list pagination and counts.,Done,Medium,user-dev,user-jordan,76,3,2026-10-20T10:00:00Z,2026-11-05T10:00:00Z
+50220,FIN-220,FIN,Bug,Statements export,Fintech statements export bug.,Open,High,user-dev2,user-lee,91,3,2026-11-08T10:00:00Z,2026-11-08T10:00:00Z
+50231,FIN-231,FIN,Story,KYC form layout,Fintech onboarding form layout.,In Progress,Medium,user-dev2,user-lee,91,5,2026-11-07T10:00:00Z,2026-11-09T10:00:00Z
+50244,FIN-244,FIN,Task,Dashboard tiles,Fintech dashboard tile spacing.,Open,Low,user-dev2,user-lee,91,2,2026-11-06T10:00:00Z,2026-11-06T10:00:00Z
+40377,PORTAL-377,PORTAL,Story,Messaging compose,Secure message compose screen.,Done,Medium,user-dev,user-jordan,75,3,2026-10-12T10:00:00Z,2026-10-22T10:00:00Z
+40395,PORTAL-395,PORTAL,Story,Document center,Lab results listing.,In Progress,Medium,user-dev,user-jordan,77,5,2026-11-01T10:00:00Z,2026-11-04T10:00:00Z

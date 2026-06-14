@@ -1,0 +1,15 @@
+id,type,status,title,space_key,parent_id,version,body,created_by,created_at
+200501,page,current,Patient portal refill flow acceptance criteria,PORTAL,200500,4,Version v2.0 (current). Empty state must show the member last refill date and the pharmacy contact line. Confirm screen text contrast must meet AA at 4.5:1. Primary button labels must not truncate or clip.,jordan.pm,2026-11-13T09:00:00Z
+200500,page,current,Patient portal redesign home,PORTAL,,6,Landing space for the patient portal redesign engagement.,jordan.pm,2026-06-01T10:00:00Z
+200502,page,current,Refill flow navigation map,PORTAL,200500,3,Top level routes and screen names for the medication refill flow.,jordan.pm,2026-09-18T10:00:00Z
+200503,page,current,Patient portal content model,PORTAL,200500,5,"Content types for messages, appointments, and documents.",cass.research,2026-08-22T10:00:00Z
+200504,page,current,Design system tokens,PORTAL,200500,7,"Color, spacing, and type tokens for the portal theme.",anita,2026-10-20T10:00:00Z
+200505,page,current,Onboarding flow acceptance criteria,PORTAL,200500,2,First run consent and profile setup screens.,jordan.pm,2026-09-30T10:00:00Z
+200506,page,current,Messaging flow acceptance criteria,PORTAL,200500,3,Secure message compose and attachments behavior.,jordan.pm,2026-10-11T10:00:00Z
+200507,page,current,Appointments flow notes,PORTAL,200500,2,Scheduling and reschedule edge cases.,cass.research,2026-11-04T10:00:00Z
+200508,page,current,Accessibility annotations index,PORTAL,200500,4,Where accessibility annotations live for each portal flow.,anita,2026-07-15T10:00:00Z
+200509,page,current,Refill flow research readout,PORTAL,200500,2,Usability findings from the last moderated sessions on the refill flow.,cass.research,2026-10-25T10:00:00Z
+200510,page,current,Document center spec,PORTAL,200500,3,Lab results and after visit summaries listing.,jordan.pm,2026-11-01T10:00:00Z
+200511,page,current,Search flow acceptance criteria,PORTAL,200500,3,Provider and document search behavior.,jordan.pm,2026-10-29T10:00:00Z
+200512,page,current,Member dashboard spec,PORTAL,200500,4,Cards and ordering on the landing screen.,anita,2026-10-07T10:00:00Z
+200513,page,current,Notifications spec,PORTAL,200500,2,In app and email notification rules.,jordan.pm,2026-11-06T10:00:00Z

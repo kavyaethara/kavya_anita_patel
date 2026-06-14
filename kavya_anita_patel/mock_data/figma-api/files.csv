@@ -1,0 +1,8 @@
+file_key,project_id,name,thumbnail_url,last_modified,version,role,editor_type
+FKportal001,proj-portal,Refill flow frames,https://figma-thumbs.example.com/p1.png,2026-11-10T10:00:00Z,512001,owner,figma
+FKportal002,proj-portal,Portal design system,https://figma-thumbs.example.com/p2.png,2026-10-18T10:00:00Z,512002,owner,figma
+FKportal003,proj-portal,Appointments frames,https://figma-thumbs.example.com/p3.png,2026-10-30T10:00:00Z,512003,editor,figma
+FKportal004,proj-portal,Messaging frames,https://figma-thumbs.example.com/p4.png,2026-10-09T10:00:00Z,512004,editor,figma
+FKportal005,proj-portal,Onboarding frames,https://figma-thumbs.example.com/p5.png,2026-09-28T10:00:00Z,512005,owner,figma
+FKportal006,proj-portal,Dashboard frames,https://figma-thumbs.example.com/p6.png,2026-10-06T10:00:00Z,512006,editor,figma
+FKportal007,proj-portal,Search frames,https://figma-thumbs.example.com/p7.png,2026-10-27T10:00:00Z,512007,viewer,figma

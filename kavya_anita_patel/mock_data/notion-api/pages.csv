@@ -1,0 +1,8 @@
+id,parent_type,parent_id,title,created_time,last_edited_time,created_by,archived,icon,cover_url
+page-read,workspace,workspace-anita,Reading highlights,2025-09-01T10:05:00.000Z,2026-11-02T09:00:00.000Z,user-anita,false,book,
+page-run,workspace,workspace-anita,Run log,2025-10-01T10:05:00.000Z,2026-11-09T09:00:00.000Z,user-anita,false,run,
+page-recipe,workspace,workspace-anita,Recipe ideas,2025-11-01T10:05:00.000Z,2026-10-26T09:00:00.000Z,user-anita,false,fork,
+page-mentor,workspace,workspace-anita,Mentoring notes,2026-01-01T10:05:00.000Z,2026-11-06T09:00:00.000Z,user-anita,false,note,
+page-talk,workspace,workspace-anita,Conference talk drafts,2026-02-01T10:05:00.000Z,2026-10-16T09:00:00.000Z,user-anita,true,mic,
+page-trip,workspace,workspace-anita,Trip planning,2026-03-01T10:05:00.000Z,2026-11-01T09:00:00.000Z,user-anita,false,plane,
+page-home,workspace,workspace-anita,Home projects,2026-04-01T10:05:00.000Z,2026-10-30T09:00:00.000Z,user-anita,false,home,

@@ -1,0 +1,7 @@
+difficulty: hard
+modalities: [text, document, screenshot]
+l1: operations_qa
+l2: ui_ux_screenshot_audit_form_filling
+task_type: multimodal_reconciliation
+required_apis: [confluence, airtable]
+distractor_apis: [figma, contentful, notion, jira]

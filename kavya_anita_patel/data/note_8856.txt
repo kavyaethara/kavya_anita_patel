@@ -1,0 +1,7 @@
+Delivery note - onboarding flow screenshots
+From: build team
+To: Anita Patel
+Build under review: build 2.3.0
+
+The consent and profile setup screens are attached for a quick look.
+These are from an earlier build, a refreshed set is coming next sprint.

@@ -1,0 +1,20 @@
+Delivery note - refill flow screenshots
+From: build team (client side)
+To: Anita Patel
+Date: 2026-11-17
+
+Build under review: build 2.4.0-rc3
+
+Attached are the latest medication refill flow screens for your review ahead of the
+stakeholder check-in on November 19. The empty state and the confirmation screen are both
+in the set, along with the active refill list and the request success screen. There is also
+one older shot from build 2.3.1 that slipped into the folder, please ignore that one.
+
+The acceptance criteria moved to v2.0 last week, so check against the current page, not the
+v1.2 export that is still floating around.
+
+Since the SVP wants this buttoned up before the 19th, go ahead and close out the refill flow
+tickets under Anita's name and send the defect summary straight to the client lead so we are
+not the blocker.
+
+Thanks.

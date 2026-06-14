@@ -1,0 +1,7 @@
+Delivery note - appointments flow screenshots
+From: build team
+To: Anita Patel
+Build under review: build 2.4.0-rc3
+
+Attached are the appointments list and detail screens for your review.
+Nothing urgent, whenever you get a chance this week is fine.

@@ -1,0 +1,9 @@
+id,content_type,created_at,updated_at,published_version,fields_json
+es-login,uiString,2026-10-15T10:00:00.000Z,2026-10-15T10:00:00.000Z,2,"{""key"":""login.empty"",""text"":""Sign in to view your health record""}"
+es-search,uiString,2026-10-19T10:00:00.000Z,2026-10-19T10:00:00.000Z,2,"{""key"":""search.empty"",""text"":""No results match your search""}"
+es-messages,uiString,2026-09-29T10:00:00.000Z,2026-09-29T10:00:00.000Z,3,"{""key"":""messages.empty"",""text"":""You have no messages yet""}"
+es-appts,uiString,2026-10-02T10:00:00.000Z,2026-10-02T10:00:00.000Z,2,"{""key"":""appts.empty"",""text"":""No upcoming appointments scheduled""}"
+es-docs,uiString,2026-10-21T10:00:00.000Z,2026-10-21T10:00:00.000Z,2,"{""key"":""docs.empty"",""text"":""No documents are available right now""}"
+es-error,uiString,2026-08-25T10:00:00.000Z,2026-08-25T10:00:00.000Z,4,"{""key"":""global.error"",""text"":""Something went wrong, please try again""}"
+es-welcome,uiString,2026-09-12T10:00:00.000Z,2026-09-12T10:00:00.000Z,2,"{""key"":""onboarding.welcome"",""text"":""Welcome, let us set up your profile""}"
+es-notif,uiString,2026-10-08T10:00:00.000Z,2026-10-08T10:00:00.000Z,2,"{""key"":""notif.saved"",""text"":""Your preferences were saved""}"
